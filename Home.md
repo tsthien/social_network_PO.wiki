@@ -1,3 +1,3 @@
 Содержание нашего проекта
-- [О Наше команде](https://github.com/anewday1999/social_network_PO/wiki/O-commande)
+- [О Наше команде](https://github.com/anewday1999/social_network_PO/wiki/О-Команде)
 - [Техническое задание]
